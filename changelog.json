@@ -1,6 +1,15 @@
 {
- "latest": 68700,
+ "latest": 68701,
  "entries": [
+  {
+   "versionCode": 68701,
+   "versionName": "6.87.1",
+   "date": "2026-11-29",
+   "critical": false,
+   "title": "v6.87.1 — Übersetzungen: Absturzberichte und Stimmungen",
+   "de": "• FIX: Der Schalter für Absturzberichte in den Einstellungen heißt jetzt auch auf Deutsch so – bisher stand dort noch englisch „Crash Reports“.\n• FIX: Im Stimmungs-Browse heißen Analyse und Kacheln jetzt Stimmungsanalyse und Stimmungen – ohne englisches „Mood“. Dasselbe in zehn weiteren Sprachen, darunter Französisch, Hindi, Malaiisch und Ukrainisch.",
+   "en": "• FIX: In German, the switch for crash reports in the settings now has a German name – it still read “Crash Reports”.\n• FIX: Mood Browse and a few other places no longer show the English word “Mood” in German and ten other languages, among them French, Hindi, Malay and Ukrainian."
+  },
   {
    "versionCode": 68700,
    "versionName": "6.87.0",
@@ -126,15 +135,6 @@
    "title": "v6.81.0 — Kontext Auto-Wechsel: neue Aktionen",
    "de": "• NEU: Kontext-Regeln können jetzt ein Genre, einen Künstler, ein Album, einen Ordner oder deine Favoriten abspielen – direkt aus deiner Bibliothek gewählt, mit Suche.\n• VERBESSERT: Smarte Playlist und Queue-Vorlage wählst du aus einer Liste, und die Regelkarte zeigt Namen statt Nummern.\n• BEHOBEN: „Ordner abspielen“ startet jetzt wirklich den Ordner.\n• BEHOBEN: Treffen mehrere Regeln gleichzeitig zu, spielt jetzt die mit der höheren Priorität – vorher setzte sich nach und nach die niedrigste durch.",
    "en": "• NEW: Context rules can now play a genre, an artist, an album, a folder or your favorites – picked straight from your library, with search.\n• IMPROVED: You choose smart playlists and queue presets from a list, and the rule card shows names instead of numbers.\n• FIXED: \"Play folder\" now really starts the folder.\n• FIXED: When several rules match at once, the one with the higher priority now plays – before, the lowest one won in the end."
-  },
-  {
-   "versionCode": 68003,
-   "versionName": "6.80.3",
-   "date": "2026-11-22",
-   "critical": false,
-   "title": "v6.80.3 — DJ-Plattenspieler mit beweglichem Tonarm",
-   "de": "• VERBESSERT: Der Tonarm des DJ-Plattenspielers ist größer und bewegt sich wie echt: Bei Play setzt er am Außenrand der Platte auf und wandert mit dem Lied nach innen, bei Pause ruht er neben dem Teller.\n• BEHOBEN: Das feine Gittermuster neben dem Tonarm ist verschwunden.",
-   "en": "• IMPROVED: The DJ turntable's tonearm is larger and moves like a real one: on play it drops onto the outer edge of the record and travels inwards with the song, on pause it rests beside the platter.\n• FIXED: The faint grid pattern next to the tonearm is gone."
   }
  ]
 }

@@ -695,7 +695,7 @@ Beides wirkt in der ganzen App, auch auf dem Fahrzeugbildschirm. Ein Farbdesign 
 | BPM-Anzeige, Tonart-Anzeige | Marken im Player | (Frei) |
 | Bass-Vibration, Gestensteuerung | Hauptschalter | (Pro) |
 | Batteriesparmodus | Stromhungrige Funktionen ruhen – Einzelheiten im Batterie-Modus | (Frei) |
-| Crash Reports | Fragt nach einem Absturz, ob ein Bericht gesendet werden soll | (Frei) |
+| Absturzberichte | Fragt nach einem Absturz, ob ein Bericht gesendet werden soll | (Frei) |
 | OpenStreetMap-Abfragen | Standardmäßig **aus**. Nur für die Regel „Natur in der Nähe“; sendet auf etwa 110 m gerundete Koordinaten. | (Frei) |
 
 **3. Bibliothek**
@@ -8769,11 +8769,11 @@ Auch **keine Datei- und Ordnernamen**: Hing der Absturz an einer Datei, nimmt di
 
 #### Einschalten
 
-![Die Zeile Crash Reports in den Einstellungen, der Schalter ist aus.](bilder/absturz-einstellung.webp)
+![Die Zeile Absturzberichte in den Einstellungen, der Schalter ist aus.](bilder/absturz-einstellung.webp)
 *Der Schalter für die Absturzberichte – ab Werk aus.*
-*→ Einstellungen → Wiedergabe → Crash Reports*
+*→ Einstellungen → Wiedergabe → Absturzberichte*
 
-**Einstellungen → Wiedergabe → Crash Reports**. Ab Werk ist der Schalter **aus**: Ohne dein Zutun fragt die App nach einem Absturz nichts und schickt nichts. Der Schalter wirkt sofort.
+**Einstellungen → Wiedergabe → Absturzberichte**. Ab Werk ist der Schalter **aus**: Ohne dein Zutun fragt die App nach einem Absturz nichts und schickt nichts. Der Schalter wirkt sofort.
 
 #### So läuft es ab
 
