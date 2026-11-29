@@ -1,6 +1,24 @@
 {
- "latest": 68603,
+ "latest": 68700,
  "entries": [
+  {
+   "versionCode": 68700,
+   "versionName": "6.87.0",
+   "date": "2026-11-29",
+   "critical": false,
+   "title": "v6.87.0 — Playlists ordnen",
+   "de": "• NEU: In einer Playlist kannst du Titel verschieben: lange drücken, festhalten und nach oben oder unten ziehen – am Rand scrollt die Liste mit.\n• NEU: Jeder Titel trägt vorn seine Nummer und zeigt dieselben Angaben wie die Bibliothek: Bitrate, Format, BPM, Herz für Favoriten und Dauer.\n• NEU: Oben steht der Name der Playlist (fehlte bisher), darunter die Zahl der Titel und die gesamte Spielzeit.\n• FIX: Auf faltbaren Handys liegt das X im Vollbild-Visualizer nicht mehr unter der Kamera.",
+   "en": "• NEW: You can move titles in a playlist: press and hold, then drag up or down – at the edge the list scrolls along.\n• NEW: Every title shows its number in front and the same details as the library: bitrate, format, BPM, the heart for favorites and the length.\n• NEW: The top bar shows the name of the playlist (it was missing), below it the number of titles and the total playing time.\n• FIX: On foldable phones the X of the Fullscreen Visualizer no longer sits under the camera."
+  },
+  {
+   "versionCode": 68604,
+   "versionName": "6.86.4",
+   "date": "2026-11-28",
+   "critical": false,
+   "title": "v6.86.4 — Sortieren in der ganzen Bibliothek",
+   "de": "• FIX: Der Sortier-Knopf der Bibliothek wirkt jetzt in jedem Reiter und in jeder Chip-Liste – auch in Zuletzt, Meistgehört, Neu, Alben, Künstler, Ordner und Genres. Nach dem Sortieren beginnt die Liste oben.\n• Listen mit eigener Reihenfolge (Zuletzt, Meistgehört, Neu, Chips) öffnen wie bisher in ihrer Reihenfolge; „Ursprüngliche Reihenfolge“ im Menü stellt sie wieder her.\n• Alben, Künstler, Ordner und Genres lassen sich von A bis Z, von Z bis A, nach den meisten Titeln und – wo es passt – nach Länge oder „Zuletzt hinzugefügt“ ordnen.",
+   "en": "• FIX: The library's sort button now works in every tab and every chip list – including Recent, Most Played, New, Albums, Artists, Folders and Genres. After sorting, the list starts at the top.\n• Lists with an order of their own (Recent, Most Played, New, chips) still open in that order; “Original order” in the menu brings it back.\n• Albums, artists, folders and genres can be sorted A to Z, Z to A, by most songs and – where it fits – by length or “Recently added”."
+  },
   {
    "versionCode": 68603,
    "versionName": "6.86.3",
@@ -117,24 +135,6 @@
    "title": "v6.80.3 — DJ-Plattenspieler mit beweglichem Tonarm",
    "de": "• VERBESSERT: Der Tonarm des DJ-Plattenspielers ist größer und bewegt sich wie echt: Bei Play setzt er am Außenrand der Platte auf und wandert mit dem Lied nach innen, bei Pause ruht er neben dem Teller.\n• BEHOBEN: Das feine Gittermuster neben dem Tonarm ist verschwunden.",
    "en": "• IMPROVED: The DJ turntable's tonearm is larger and moves like a real one: on play it drops onto the outer edge of the record and travels inwards with the song, on pause it rests beside the platter.\n• FIXED: The faint grid pattern next to the tonearm is gone."
-  },
-  {
-   "versionCode": 68002,
-   "versionName": "6.80.2",
-   "date": "2026-11-21",
-   "critical": false,
-   "title": "v6.80.2 — Kleinere App",
-   "de": "• VERBESSERT: Die App ist rund 70 MB kleiner. Die Bilder von Kassettenrekorder, Bandmaschine, Jukebox, Vintage-Plattenspieler und DJ-Plattenspieler liegen jetzt in einem sparsameren Format vor – sie sehen aus wie bisher und reagieren genauso.",
-   "en": "• IMPROVED: The app is about 70 MB smaller. The pictures of the cassette player, reel-to-reel, jukebox, vintage turntable and DJ turntable now use a leaner format – they look and respond just as before."
-  },
-  {
-   "versionCode": 68001,
-   "versionName": "6.80.1",
-   "date": "2026-11-20",
-   "critical": false,
-   "title": "v6.80.1 — Querformat auch für Unterseiten und Dialoge",
-   "de": "• VERBESSERT: Querformat auch für die Unterseiten: Gesten-Anleitung und Test-Bereich, Themes je Level, Track-Cutter, Nostalgie „An diesem Tag“ und „Zeitreise“, laufende Party, Fernbedienung im Beifahrer-Modus und der Rückblick von Music Wrapped stehen quer nebeneinander; Datenschutz, Nutzungsbedingungen und Impressum lesen sich quer in einer Spalte gut lesbarer Breite. Dialoge sind am Handy quer breiter.\n• BEHOBEN: Am Handy quer fehlten in der Pro-Kaufkarte die Kaufknöpfe, im Track-Cutter der Speichern-Knopf, im Import-Dialog des Sharing Hub ein Weg, im QR-Dialog die Knöpfe; mehrere Dialoge waren abgeschnitten. Beim Drehen schließt sich der Import-Dialog nicht mehr, und ruhende Vumikio Pets bleiben im Bild. Im Beifahrer-Modus wartet der Host wieder mit derselben PIN, wenn der Beifahrer trennt, und der Beifahrer sucht wieder, wenn der Host trennt; die Reiter brechen bei großer Schrift nicht mehr mitten im Wort um. Auf Android 10 und 11 stimmen die Ansichten jetzt auch nach dem Drehen.",
-   "en": "• IMPROVED: Landscape for the sub-screens too: gesture guide and test area, themes per level, Track Cutter, Nostalgia \"On This Day\" and \"Time Travel\", a running party, the passenger remote and the Music Wrapped story sit side by side; privacy policy, terms and legal notice read as one column of comfortable width. On a phone held sideways dialogs are wider.\n• FIXED: On a phone held sideways the Pro sheet lacked its buy buttons, Track Cutter its save button, the Sharing Hub import dialog one of its ways and the QR dialog its buttons; several dialogs were cut off. Turning the device no longer closes the import dialog, and resting Vumikio Pets stay on the screen. In passenger mode the host waits again under the same PIN when the passenger disconnects, and the passenger searches again when the host disconnects; with a large font the tabs no longer break inside a word. On Android 10 and 11 the screens are now right after turning, too."
   }
  ]
 }

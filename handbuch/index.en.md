@@ -566,15 +566,15 @@ The **+** button at the bottom right creates a new one. Tapping the row opens it
 
 #### Inside a playlist
 
-![Inside a playlist: at the top the number of songs and the play button.](bilder/en/playlists-innen.webp)
+![Inside a playlist: at the top the number of songs and the playing time, below them the numbered songs.](bilder/en/playlists-innen.webp)
 
-- A bar at the top, **“Play *[count]* songs”** – starts from the beginning.
-- A **search field** filters within the playlist.
+- Under the name you see the **number of songs** and the **total playing time**, below it a bar, **“Play *[count]* songs”** – starts from the beginning.
+- Every song shows its **number** in front and the same details as the library: bitrate, format, tempo, the heart for favorites and the length on the right.
 - Tapping a song starts from that point.
 - The **minus** on the right removes a song. The file stays.
-- The **+** at the top leads to the song selection.
+- The **+** at the top leads to the song selection, which has a search field.
 
-The order results from when something was added. **Re-sorting is not provided.**
+**Changing the order:** Press and hold a song until it lifts, then drag it up or down and let go. At the top or bottom edge the list scrolls along, so a song travels from place twenty to place three in one go. The new order applies everywhere at once: when playing, in Android Auto, by voice command and in the backup. With TalkBack every row offers the actions **Move up** and **Move down**.
 
 #### Getting songs in
 
@@ -601,7 +601,7 @@ Both also work through the voice button on the steering wheel, provided AutoPlay
 
 #### Tips
 
-- Since you can't re-sort, it's worth adding the songs in the order you want right away.
+- New songs always land at the end. A long press then takes them to their place.
 - Short, clear names make it easier to call them up by voice. “Workshop” is recognized more reliably than “Mix for Saturdays in the workshop”.
 - If you've forgotten the name of a playlist, say “Show my playlists” – the overview opens without anything starting to play.
 
@@ -759,7 +759,7 @@ Bitrate · format · tempo · file size – separated by dots. Anything that isn
 ![This is where the line with bitrate, format and file size is turned on.](bilder/en/songdetails-einschalten.webp)
 *→ Settings → Library → Show song details*
 
-**Settings → Library → Show song details**. The line then appears in all lists – library, playlists, queue.
+**Settings → Library → Show song details**. The line then appears in the library and in the playlists.
 
 #### How it works with other features
 

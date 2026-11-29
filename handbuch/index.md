@@ -566,15 +566,15 @@ Die Schaltfläche **+** unten rechts legt eine neue an. Ein Tippen auf die Zeile
 
 #### In einer Playlist
 
-![In einer Playlist: oben die Zahl der Titel und der Knopf zum Abspielen.](bilder/playlists-innen.webp)
+![In einer Playlist: oben Titelzahl und Spielzeit, darunter die nummerierten Titel.](bilder/playlists-innen.webp)
 
-- Oben eine Leiste **„*[Anzahl]* Songs abspielen“** – startet von vorn.
-- Ein **Suchfeld** filtert innerhalb der Playlist.
+- Unter dem Namen stehen die **Zahl der Titel** und die **gesamte Spielzeit**, darunter eine Leiste **„*[Anzahl]* Songs abspielen“** – startet von vorn.
+- Jeder Titel trägt vorn seine **Nummer** und zeigt dieselben Angaben wie in der Bibliothek: Bitrate, Format, Tempo, das Herz für Favoriten und rechts die Dauer.
 - Ein Tippen auf einen Titel startet ab dieser Stelle.
 - Das **Minus** rechts nimmt einen Titel heraus. Die Datei bleibt.
-- Das **+** oben führt zur Titelauswahl.
+- Das **+** oben führt zur Titelauswahl, dort mit einem Suchfeld.
 
-Die Reihenfolge ergibt sich daraus, wann etwas hinzugefügt wurde. **Umsortieren ist nicht vorgesehen.**
+**Reihenfolge ändern:** Einen Titel lange gedrückt halten, bis er sich hebt, dann nach oben oder unten ziehen und loslassen. Am oberen oder unteren Rand läuft die Liste mit, so wandert ein Titel in einem Zug von Platz zwanzig auf Platz drei. Die neue Reihenfolge gilt sofort überall: beim Abspielen, in Android Auto, per Sprachbefehl und in der Sicherung. Mit TalkBack bietet jede Zeile die Aktionen **Nach oben** und **Nach unten**.
 
 #### Titel hineinbekommen
 
@@ -601,7 +601,7 @@ Beides funktioniert auch über die Sprechtaste am Lenkrad, sofern AutoPlayer als
 
 #### Tipps
 
-- Da nicht umsortiert werden kann, lohnt es sich, die Titel gleich in der gewünschten Reihenfolge hinzuzufügen.
+- Neue Titel landen immer am Ende. Mit einem langen Druck kommen sie danach an ihren Platz.
 - Kurze, klare Namen erleichtern das Ansprechen per Sprache. „Werkstatt“ wird sicherer erkannt als „Mix für samstags in der Werkstatt“.
 - Wer den Namen einer Playlist nicht mehr weiß, sagt „Zeige meine Playlists“ – die Übersicht öffnet sich, ohne dass etwas zu spielen beginnt.
 
@@ -759,7 +759,7 @@ Bitrate · Format · Tempo · Dateigröße – durch Punkte getrennt. Was nicht 
 ![Hier wird die Zeile mit Bitrate, Format und Dateigröße eingeschaltet.](bilder/songdetails-einschalten.webp)
 *→ Einstellungen → Bibliothek → Song-Details anzeigen*
 
-**Einstellungen → Bibliothek → Song-Details anzeigen**. Die Zeile erscheint danach in allen Listen – Bibliothek, Playlists, Warteschlange.
+**Einstellungen → Bibliothek → Song-Details anzeigen**. Die Zeile erscheint danach in der Bibliothek und in den Playlists.
 
 #### Zusammenspiel
 
