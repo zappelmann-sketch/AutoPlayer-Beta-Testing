@@ -1,6 +1,15 @@
 {
- "latest": 68701,
+ "latest": 68702,
  "entries": [
+  {
+   "versionCode": 68702,
+   "versionName": "6.87.2",
+   "date": "2026-12-01",
+   "critical": false,
+   "title": "v6.87.2 — Pet-Sprüche und Datenschutz",
+   "de": "• VERBESSERT: Die Vumikio Pets sprechen ohne Kraftausdrücke – ein paar Sprüche sind in allen Sprachen freundlicher formuliert, mit gleichem Sinn.\n• VERBESSERT: Die Datenschutzerklärung nennt jetzt, dass Googles Nearby-Schnittstelle (Beifahrer-Modus, Geräte-Übertragung) Nutzungsstatistik an Google schickt – abschaltbar in den Android-Einstellungen unter Google → Nutzung und Diagnose.",
+   "en": "• IMPROVED: The Vumikio Pets speak without swear words – a few lines are now worded more kindly in every language, with the same meaning.\n• IMPROVED: The privacy policy now says that Google's Nearby interface (Passenger Mode, device transfer) sends usage statistics to Google – you can turn this off in the Android settings under Google → Usage & diagnostics."
+  },
   {
    "versionCode": 68701,
    "versionName": "6.87.1",
@@ -126,15 +135,6 @@
    "title": "v6.82.0 — Bewertungsfenster",
    "de": "• NEU: Nach besonderen Momenten – etwa einem Surf-the-Beat-Rekord ab einer Million Punkten – lädt ein kleines Fenster ein, AutoPlayer bei Google Play zu bewerten.\n• Höchstens einmal im Monat, nie im Auto, und mit „Nicht mehr fragen“ ist für immer Ruhe.\n• Aktiv ab dem Start im Play Store.",
    "en": "• NEW: After special moments – such as a Surf the Beat record of a million points or more – a small window invites you to rate AutoPlayer on Google Play.\n• At most once a month, never in the car, and “Don’t ask again” ends it for good.\n• Active from the Play Store launch."
-  },
-  {
-   "versionCode": 68100,
-   "versionName": "6.81.0",
-   "date": "2026-11-22",
-   "critical": false,
-   "title": "v6.81.0 — Kontext Auto-Wechsel: neue Aktionen",
-   "de": "• NEU: Kontext-Regeln können jetzt ein Genre, einen Künstler, ein Album, einen Ordner oder deine Favoriten abspielen – direkt aus deiner Bibliothek gewählt, mit Suche.\n• VERBESSERT: Smarte Playlist und Queue-Vorlage wählst du aus einer Liste, und die Regelkarte zeigt Namen statt Nummern.\n• BEHOBEN: „Ordner abspielen“ startet jetzt wirklich den Ordner.\n• BEHOBEN: Treffen mehrere Regeln gleichzeitig zu, spielt jetzt die mit der höheren Priorität – vorher setzte sich nach und nach die niedrigste durch.",
-   "en": "• NEW: Context rules can now play a genre, an artist, an album, a folder or your favorites – picked straight from your library, with search.\n• IMPROVED: You choose smart playlists and queue presets from a list, and the rule card shows names instead of numbers.\n• FIXED: \"Play folder\" now really starts the folder.\n• FIXED: When several rules match at once, the one with the higher priority now plays – before, the lowest one won in the end."
   }
  ]
 }
