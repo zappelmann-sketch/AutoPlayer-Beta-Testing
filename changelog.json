@@ -1,6 +1,15 @@
 {
- "latest": 68705,
+ "latest": 68706,
  "entries": [
+  {
+   "versionCode": 68706,
+   "versionName": "6.87.6",
+   "date": "2026-12-02",
+   "critical": false,
+   "title": "v6.87.6 — Meine Orte wieder genau",
+   "de": "• FIX: Das Standort-Symbol unter „Meine Orte“ bietet wieder den genauen Standort an. So sitzt ein neuer Pin gleich richtig – wichtig für Kontext-Regeln mit kleinem Radius.",
+   "en": "• FIX: The location symbol in “My places” offers your precise location again, so a new pin lands in the right place – important for context rules with a small radius."
+  },
   {
    "versionCode": 68705,
    "versionName": "6.87.5",
@@ -126,15 +135,6 @@
    "title": "v6.85.1 — Party Mode im Handbuch, Medientaste",
    "de": "• VERBESSERT: Das Handbuch-Kapitel Party Mode erklärt das eigene Party-WLAN, Internet für Gäste, die Pets auf der Gastseite, die Sicherheit im Detail und was bei einer Zeitüberschreitung hilft – mit neuen Bildern.\n• NEU: Die Gastseite einer Party gibt es jetzt auch in traditionellem Chinesisch.\n• FIX: Play auf Kopfhörer, Bluetooth oder Autoradio startet die Wiedergabe jetzt auch nach einem Neustart des Handys.\n• FIX: In der Party-Einrichtung steht unter „Aktuelles WLAN verwenden“ immer das WLAN, mit dem das Handy verbunden ist.",
    "en": "• IMPROVED: The Party Mode chapter of the user guide explains the party's own Wi-Fi, internet for guests, the pets on the guest page, security in detail and what helps with a timeout – with new pictures.\n• NEW: A party's guest page is now also available in Traditional Chinese.\n• FIX: Play on headphones, Bluetooth or a car stereo now starts playback even after the phone has restarted.\n• FIX: In the party setup, “Use current WiFi” always shows the Wi-Fi the phone is connected to."
-  },
-  {
-   "versionCode": 68500,
-   "versionName": "6.85.0",
-   "date": "2026-11-24",
-   "critical": false,
-   "title": "v6.85.0 — Pets auf der Party-Gastseite",
-   "de": "• NEU: Auf der Gastseite einer Party tanzen die Vumikio Pets – Octo begrüßt jeden Gast mit dem Namen der Party. Antippen für einen Spruch, doppelt antippen für einen Trick, ziehen zum Verschieben; Gäste wählen kein, ein oder alle Pets.\n• NEU: Oben auf der Gastseite stehen Logo und Name der App – mit Internet führt ein Knopf zu AutoPlayer bei Google Play (ab dem Store-Start).",
-   "en": "• NEW: The Vumikio Pets dance on a party's guest page – Octo welcomes every guest with the party's name. Tap for a line, double-tap for a trick, drag to move; guests pick no pet, one or all.\n• NEW: The app's logo and name sit at the top of the guest page – with internet a button leads to AutoPlayer on Google Play (from the store launch on)."
   }
  ]
 }
