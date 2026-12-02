@@ -2621,13 +2621,13 @@ Each condition has a mood profile with a tempo and energy range. The time of day
 
 #### How to use it
 
-![Android's question whether AutoPlayer may access the device location: Approximate is selected, below it While using the app, Only this time and Don’t allow.](bilder/en/wetter-standortfrage.webp)
-*Android's question about the location. For Weather DJ, **Approximate** is enough.*
+![Android's question whether AutoPlayer may access the device’s approximate location, below it While using the app, Only this time and Don’t allow.](bilder/en/wetter-standortfrage.webp)
+*Android's question about the approximate location – Weather DJ needs no more.*
 *→ Weather DJ → turn on the switch → Grant Permission*
 
 1. **Menu → Tools & Features → Weather DJ**
 2. Turn on the switch. As long as it is off, the screen shows no weather and no songs and asks for nothing.
-3. If the location permission is missing, the app asks for it now: tap **Grant Permission**. In Android's question, **Approximate** is enough; with **While using the app** the permission stays in place. GPS must be on. If you decline, the switch stays off.
+3. If the location permission is missing, the app asks for it now: tap **Grant Permission**. Android asks only for the approximate location; with **While using the app** the permission stays in place. GPS must be on. If you decline, the switch stays off.
 4. The app shows temperature, wind and weather condition, and below them the collection
 5. Play with the round button at the bottom right – or tap a song, and the list starts there. The refresh icon at the top checks the weather again.
 
@@ -2839,7 +2839,7 @@ The passenger controls the music from their own phone. The driver doesn't have t
 
 #### The connection
 
-1. AutoPlayer must be running on both devices, with Bluetooth and location permission.
+1. AutoPlayer must be running on both devices. From Android 13 on the **Nearby devices** permission is enough; up to Android 12 it also needs the location permission.
 2. **Driver:** Menu → Passenger Mode → **HOST**. A four-digit PIN appears.
 3. **Passenger:** Menu → Passenger Mode → **PASSENGER**. The driver's device appears in the list, with the PIN to compare.
 4. Tap it, connect – done.

@@ -1,6 +1,15 @@
 {
- "latest": 68704,
+ "latest": 68705,
  "entries": [
+  {
+   "versionCode": 68705,
+   "versionName": "6.87.5",
+   "date": "2026-12-02",
+   "critical": false,
+   "title": "v6.87.5 — Standort nur so genau wie nötig",
+   "de": "• VERBESSERT: Der Wetter-DJ und das Standort-Symbol unter „Meine Orte“ fragen nur noch nach dem ungefähren Standort – mehr brauchen sie nicht.\n• VERBESSERT: Geräte-Transfer und Beifahrer-Modus fragen ab Android 13 nicht mehr nach dem Standort, „Geräte in der Nähe“ genügt.",
+   "en": "• IMPROVED: Weather DJ and the location symbol in “My places” now ask only for your approximate location – they need no more.\n• IMPROVED: Device Transfer and Passenger Mode no longer ask for your location on Android 13 and later; “Nearby devices” is enough."
+  },
   {
    "versionCode": 68704,
    "versionName": "6.87.4",
@@ -126,15 +135,6 @@
    "title": "v6.85.0 — Pets auf der Party-Gastseite",
    "de": "• NEU: Auf der Gastseite einer Party tanzen die Vumikio Pets – Octo begrüßt jeden Gast mit dem Namen der Party. Antippen für einen Spruch, doppelt antippen für einen Trick, ziehen zum Verschieben; Gäste wählen kein, ein oder alle Pets.\n• NEU: Oben auf der Gastseite stehen Logo und Name der App – mit Internet führt ein Knopf zu AutoPlayer bei Google Play (ab dem Store-Start).",
    "en": "• NEW: The Vumikio Pets dance on a party's guest page – Octo welcomes every guest with the party's name. Tap for a line, double-tap for a trick, drag to move; guests pick no pet, one or all.\n• NEW: The app's logo and name sit at the top of the guest page – with internet a button leads to AutoPlayer on Google Play (from the store launch on)."
-  },
-  {
-   "versionCode": 68400,
-   "versionName": "6.84.0",
-   "date": "2026-11-24",
-   "critical": false,
-   "title": "v6.84.0 — Party-WLAN mit oder ohne Internet",
-   "de": "• NEU: Im Hotspot-Modus öffnet AutoPlayer ein eigenes Party-WLAN ohne Internet – Gäste erreichen nur die Party-Seite, deine mobilen Daten bleiben bei dir. Name und Passwort kommen von selbst in den WLAN-Code.\n• NEU: Schalter „Gäste dürfen über mein Handy ins Internet“ – nur wenn du ihn einschaltest, teilst du deinen Hotspot mit Internet.\n• NEU: Die Party läuft weiter, während du andere Apps nutzt – mit der Mitteilung „Party läuft“ und „Party beenden“.",
-   "en": "• NEW: In hotspot mode AutoPlayer opens its own party Wi-Fi without internet – guests reach only the party page, your mobile data stays yours. Name and password go into the Wi-Fi code by themselves.\n• NEW: Switch “Guests may use my phone’s internet” – only if you turn it on do you share a hotspot with internet.\n• NEW: The party keeps running while you use other apps – with the notification “Party running” and “End party”."
   }
  ]
 }

@@ -2621,13 +2621,13 @@ Zu jeder Lage gehört ein Stimmungsprofil mit Tempo- und Energiebereich. Die Tag
 
 #### So bedienst du ihn
 
-![Androids Frage, ob AutoPlayer den Gerätestandort abrufen darf: Ungefähr ist gewählt, darunter Bei Nutzung der App, Nur dieses Mal und Nicht zulassen.](bilder/wetter-standortfrage.webp)
-*Androids Frage nach dem Standort. Für den Wetter-DJ reicht **Ungefähr**.*
+![Androids Frage, ob AutoPlayer den ungefähren Gerätestandort abrufen darf, darunter Bei Nutzung der App, Nur dieses Mal und Nicht zulassen.](bilder/wetter-standortfrage.webp)
+*Androids Frage nach dem ungefähren Standort – mehr braucht der Wetter-DJ nicht.*
 *→ Wetter-DJ → Schalter einschalten → Berechtigung erteilen*
 
 1. **Menü → Tools & Funktionen → Wetter-DJ**
 2. Schalter einschalten. Solange er aus ist, zeigt der Bildschirm kein Wetter und keine Titel und fragt nach nichts.
-3. Fehlt die Standort-Berechtigung, fragt die App jetzt danach: **Berechtigung erteilen** antippen. In Androids Frage genügt **Ungefähr**; mit **Bei Nutzung der App** bleibt die Erlaubnis bestehen. GPS muss an sein. Lehnst du ab, bleibt der Schalter aus.
+3. Fehlt die Standort-Berechtigung, fragt die App jetzt danach: **Berechtigung erteilen** antippen. Android fragt nur nach dem ungefähren Standort; mit **Bei Nutzung der App** bleibt die Erlaubnis bestehen. GPS muss an sein. Lehnst du ab, bleibt der Schalter aus.
 4. Die App zeigt Temperatur, Wind und Wetterlage, darunter die Zusammenstellung
 5. Abspielen mit dem runden Knopf unten rechts – oder einen Titel antippen, dann beginnt die Liste dort. Das Aktualisieren-Symbol oben fragt das Wetter neu ab.
 
@@ -2839,7 +2839,7 @@ Der Beifahrer steuert die Musik vom eigenen Handy aus. Der Fahrer muss sein Ger�
 
 #### Die Verbindung
 
-1. Auf beiden Geräten muss AutoPlayer laufen, mit Bluetooth- und Standort-Berechtigung.
+1. Auf beiden Geräten muss AutoPlayer laufen. Ab Android 13 genügt die Berechtigung **Geräte in der Nähe**; bis Android 12 braucht er auch die Standort-Berechtigung.
 2. **Fahrer:** Menü → Beifahrer-Modus → **HOST**. Es erscheint eine vierstellige PIN.
 3. **Beifahrer:** Menü → Beifahrer-Modus → **BEIFAHRER**. Das Gerät des Fahrers erscheint in der Liste, mit PIN zum Abgleichen.
 4. Antippen, verbinden – fertig.
