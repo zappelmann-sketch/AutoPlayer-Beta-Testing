@@ -2861,26 +2861,26 @@ Oben eine Leiste mit dem laufenden Titel: Wiedergabe, Pause, vor, zurück, Zufal
 
 | Reiter | Inhalt |
 |---|---|
-| **Songs** | Die ganze Sammlung des Fahrers mit Suchfeld. Antippen spielt den Titel sofort – er wird dabei hinter den laufenden gesetzt, die übrige Warteschlange bleibt stehen. Das Plus hängt ihn statt­dessen hinten an. |
-| **Warteschlange** | Was als Nächstes kommt, der laufende Titel hervorgehoben. Antippen springt an diese Stelle, ohne die Liste zu verändern. |
+| **Songs** | Die ganze Sammlung des Fahrers mit Suchfeld. Antippen spielt den Titel sofort, deine eigene Warteschlange wartet dahinter. Das Plus reiht ihn in deine Warteschlange ein. |
+| **Warteschlange** | Deine eigene Warteschlange: nur die Titel, die du hinzugefügt hast, der laufende hervorgehoben. Antippen springt dorthin. |
 | **Features** | Fahrmodus-DJ starten und stoppen, Wetter-DJ auslösen und acht Stimmungen: Melancholisch, Aggressiv, Energetisch, Party, Entspannt, Fröhlich, Romantisch, Tanzbar |
 
-![Reiter Songs: die Sammlung des Fahrers mit Suchfeld. Antippen spielt den Titel, das Plus hängt ihn hinten an.](bilder/beifahrer-songs.webp)
+![Reiter Songs: die Sammlung des Fahrers mit Suchfeld. Antippen spielt den Titel, das Plus reiht ihn in deine Warteschlange ein.](bilder/beifahrer-songs.webp)
 *→ Beifahrer-Modus → verbunden → Songs*
 
-![Reiter Warteschlange: der laufende Titel hervorgehoben. Antippen springt an diese Stelle.](bilder/beifahrer-warteschlange.webp)
+![Reiter Warteschlange: nur deine eigenen Titel, oben rechts der Knopf zum Leeren.](bilder/beifahrer-warteschlange.webp)
 *→ Beifahrer-Modus → verbunden → Warteschlange*
 
 ![Reiter Features: Fahrmodus-DJ und Wetter-DJ starten, darunter die Stimmungen.](bilder/beifahrer-features.webp)
 *→ Beifahrer-Modus → verbunden → Features*
 
-#### Die Warteschlange gehört beiden
+#### Die eigene Warteschlange
 
-Fahrer und Beifahrer arbeiten an derselben Liste. Was der Beifahrer anhängt, steht auch beim Fahrer drin, und umgekehrt. Sie bleibt bestehen, solange niemand etwas ganz Neues startet – ein einzelner Titel aus der Sammlung wirft sie also nicht um.
+Nach dem Verbinden ist die Warteschlange des Beifahrers leer und zeigt nur die Titel, die er selbst mit dem Plus hinzufügt. Der erste hinzugefügte Titel spielt als Nächstes, direkt nach dem Titel, der gerade im Auto läuft; weitere folgen in der Reihenfolge, in der sie dazukamen, auch bei Zufall.
 
-Der Reiter **Warteschlange** hält sich von selbst aktuell. Stellt der Fahrer etwas um, oder übernimmt eine Automatik am Ende einer Liste, steht die neue Reihenfolge sofort auch beim Beifahrer – ohne den Reiter zu wechseln.
+Der Reiter **Warteschlange** hält sich von selbst aktuell: Ein laufender Titel des Beifahrers steht oben und ist hervorgehoben; ist er durchgelaufen, rückt der nächste nach. Der Knopf oben rechts in der Titelleiste leert die eigene Warteschlange jederzeit, der laufende Titel spielt weiter; warten noch Titel, fragt die App vorher nach.
 
-Deshalb wirken auch **vor**, **zurück**, **Zufall** und **Wiederholen** auf genau das, was in der Warteschlange steht. Ist dort nur ein einziger Titel, gibt es nichts zu überspringen und nichts zu mischen – das ist kein Fehler, sondern schlicht das Ende der Liste.
+Beim Fahrer stehen die Titel des Beifahrers ebenfalls in der Warteschlange, direkt hinter dem laufenden. Startet der Fahrer etwas ganz Neues oder stellt eine Automatik die Liste um, verschwinden die wartenden Titel auch beim Beifahrer. **Vor**, **zurück**, **Zufall** und **Wiederholen** wirken weiter auf die ganze Warteschlange des Fahrers, nicht nur auf die Titel des Beifahrers.
 
 #### Der Reiter Features
 
@@ -2896,7 +2896,7 @@ Hier startet der Beifahrer, was sonst der Fahrer auf seinem Gerät bedienen wür
 
 Erst danach übernimmt er wieder, ohne Pause dazwischen. Eine bewusste Auswahl wird also nicht beim nächsten Ortswechsel überschrieben.
 
-Eine Stimmung **schaltet dabei nichts ab**. Fahrmodus und Wetter-DJ bleiben eingeschaltet und melden das auch zurück – ihre Schalter stehen also weiter auf an, während die Stimmung läuft.
+Eine Stimmung **schaltet dabei nichts ab**, Fahrmodus und Wetter-DJ bleiben eingeschaltet und melden das auch zurück. Ihre Schalter stehen also weiter auf an, während die Stimmung läuft.
 
 #### Wenn beide DJs laufen
 

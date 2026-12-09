@@ -2861,26 +2861,26 @@ At the top a bar with the current song: play, pause, forward, back, shuffle, rep
 
 | Tab | Contents |
 |---|---|
-| **Songs** | The driver's whole collection with a search field. Tapping plays the song immediately – it is placed right after the current one, the rest of the queue stays as it is. The plus appends it at the end instead. |
-| **Queue** | What comes next, the current song highlighted. Tapping jumps to that spot without changing the list. |
+| **Songs** | The driver's whole collection with a search field. Tapping plays the song immediately, your own queue waits behind it. The plus adds it to your queue. |
+| **Queue** | Your own queue: only the songs you added, the one playing highlighted. Tapping jumps there. |
 | **Features** | Start and stop Drive Mode DJ, trigger Weather DJ and eight moods: Melancholic, Aggressive, Energetic, Party, Relaxed, Happy, Romantic, Danceable |
 
-![Songs tab: the driver's collection with a search field. Tapping plays the song, the plus appends it at the end.](bilder/en/beifahrer-songs.webp)
+![Songs tab: the driver's collection with a search field. Tapping plays the song, the plus adds it to your queue.](bilder/en/beifahrer-songs.webp)
 *→ Passenger Mode → connected → Songs*
 
-![Queue tab: the current song highlighted. Tapping jumps to that spot.](bilder/en/beifahrer-warteschlange.webp)
+![Queue tab: only your own songs, the button for clearing at the top right.](bilder/en/beifahrer-warteschlange.webp)
 *→ Passenger Mode → connected → Queue*
 
 ![Features tab: start Drive Mode DJ and Weather DJ, below them the moods.](bilder/en/beifahrer-features.webp)
 *→ Passenger Mode → connected → Features*
 
-#### The queue belongs to both
+#### The passenger's own queue
 
-Driver and passenger work on the same list. What the passenger appends is also in the driver's list, and vice versa. It stays in place as long as nobody starts something completely new – a single song from the collection therefore doesn't overturn it.
+After connecting, the passenger's queue is empty and shows only the songs they add themselves with the plus. The first song added plays next, right after the song that is playing in the car; further songs follow in the order they were added, with shuffle too.
 
-The **Queue** tab keeps itself up to date. If the driver changes something, or an automation takes over at the end of a list, the new order is immediately there for the passenger too – without switching tabs.
+The **Queue** tab keeps itself up to date: while one of the passenger's songs is playing, it is at the top and highlighted; once it has played, the next one moves up. The button at the top right of the title bar clears the passenger's own queue at any time, the playing song keeps playing; if songs are still waiting, the app asks first.
 
-That is why **forward**, **back**, **shuffle** and **repeat** also act on exactly what is in the queue. If there is only a single song in it, there is nothing to skip and nothing to shuffle – that is not a bug, but simply the end of the list.
+The driver's queue holds the passenger's songs too, right after the playing one. If the driver starts something completely new or an automation rearranges the list, the waiting songs disappear for the passenger too. **Forward**, **back**, **shuffle** and **repeat** still act on the driver's whole queue, not just on the passenger's songs.
 
 #### The Features tab
 

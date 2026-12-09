@@ -1,6 +1,15 @@
 {
- "latest": 68706,
+ "latest": 68800,
  "entries": [
+  {
+   "versionCode": 68800,
+   "versionName": "6.88.0",
+   "date": "2026-12-09",
+   "critical": false,
+   "title": "v6.88.0 — Eigene Warteschlange im Beifahrermodus",
+   "de": "• NEU: Im Beifahrermodus startet die Warteschlange des Beifahrers leer und zeigt nur die Titel, die er selbst hinzufügt.\n• NEU: Ein hinzugefügter Titel spielt als Nächstes, direkt nach dem Titel, der gerade im Auto läuft; weitere folgen in der Reihenfolge, in der sie dazukamen – auch bei Zufallswiedergabe.\n• NEU: Knopf oben rechts in der Titelleiste leert die eigene Warteschlange jederzeit; der laufende Titel spielt weiter.\n• GEÄNDERT: Datenschutzerklärung: Nachrichten auf der Mailbox der Kontaktnummer wertet ein KI-Modell nur noch auf dem Rechner des Anbieters aus – nichts geht an einen KI-Dienst.",
+   "en": "• NEW: In passenger mode the passenger's queue starts empty and shows only the songs they add themselves.\n• NEW: An added song plays next, right after the song playing in the car; further songs follow in the order they were added – with shuffle too.\n• NEW: A button at the top right of the title bar clears your own queue at any time; the playing song keeps playing.\n• CHANGED: Privacy policy: messages on the voicemail of the contact number are evaluated by an AI model on the developer's computer only – nothing goes to an AI service."
+  },
   {
    "versionCode": 68706,
    "versionName": "6.87.6",
@@ -126,15 +135,6 @@
    "title": "v6.85.2 — Genre per Sprache im Auto",
    "de": "• FIX: „Spiele Genre …“ spielt im Auto jetzt das Genre – vorher startete ein Titel, in dessen Namen die Buchstaben zufällig vorkamen.\n• VERBESSERT: Künstler, Album und Genre werden per Sprache auch erkannt, wenn das Wort „Künstler“, „Album“ oder „Genre“ mitkommt.\n• VERBESSERT: Kürzel-Genres wie „KI“ werden auch erkannt, wenn die Spracherkennung „Kai“ versteht.",
    "en": "• FIX: “Play genre …” in the car now plays the genre – before, a song whose name happened to contain the letters started.\n• IMPROVED: Artist, album and genre are recognized by voice even when the word “artist”, “album” or “genre” comes along.\n• IMPROVED: Abbreviated genres like “KI” are also recognized when speech recognition hears “Kai”."
-  },
-  {
-   "versionCode": 68501,
-   "versionName": "6.85.1",
-   "date": "2026-11-24",
-   "critical": false,
-   "title": "v6.85.1 — Party Mode im Handbuch, Medientaste",
-   "de": "• VERBESSERT: Das Handbuch-Kapitel Party Mode erklärt das eigene Party-WLAN, Internet für Gäste, die Pets auf der Gastseite, die Sicherheit im Detail und was bei einer Zeitüberschreitung hilft – mit neuen Bildern.\n• NEU: Die Gastseite einer Party gibt es jetzt auch in traditionellem Chinesisch.\n• FIX: Play auf Kopfhörer, Bluetooth oder Autoradio startet die Wiedergabe jetzt auch nach einem Neustart des Handys.\n• FIX: In der Party-Einrichtung steht unter „Aktuelles WLAN verwenden“ immer das WLAN, mit dem das Handy verbunden ist.",
-   "en": "• IMPROVED: The Party Mode chapter of the user guide explains the party's own Wi-Fi, internet for guests, the pets on the guest page, security in detail and what helps with a timeout – with new pictures.\n• NEW: A party's guest page is now also available in Traditional Chinese.\n• FIX: Play on headphones, Bluetooth or a car stereo now starts playback even after the phone has restarted.\n• FIX: In the party setup, “Use current WiFi” always shows the Wi-Fi the phone is connected to."
   }
  ]
 }
